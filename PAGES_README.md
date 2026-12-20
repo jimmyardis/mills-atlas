@@ -1,0 +1,12 @@
+# Mills' Atlas, 1825
+
+Robert Mills' district maps of South Carolina laid over the modern landscape, with every mill marked. Sumter, Kershaw and Richland so far.
+
+**Map:** https://jimmyardis.github.io/mills-atlas/
+
+This repo holds only the built site; it is generated, so don't edit it by hand.
+
+## Credits and licence
+- Plate images in `plates/`: from the [David Rumsey Map Collection](https://www.davidrumsey.com/), list nos. 2792.025 (Sumter), 2792.014 (Kershaw) and 2792.023 (Richland). Clipped, georeferenced and recompressed here. Shared under [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/): non-commercial use only, with attribution, under the same licence.
+- Modern lines and place names: US Census TIGER 2023 and USGS GNIS, public domain.
+- Map viewer: MapLibre GL JS.

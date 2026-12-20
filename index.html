@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mills' Atlas, 1825 — Sumter, Kershaw and Richland Districts</title>
+<link rel="stylesheet" href="./maplibre-gl.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+<script src="./glyphs.js"></script>
+<style>
+  :root {
+    --paper: #ece3cf;
+    --paper-deep: #e2d7bf;
+    --ink: #2b2420;
+    --ink-soft: #5a4e44;
+    --ink-faint: #9c8f80;
+    --rule: rgba(43,36,32,.18);
+    --water: #b9c4c2;
+    --water-line: #8fa3a3;
+    --accent: #8a3b2a;
+  }
+  html, body { margin:0; height:100%; background: var(--paper); color: var(--ink);
+    font-family: "EB Garamond", Georgia, serif; -webkit-font-smoothing: antialiased; }
+  #map { position:absolute; inset:0; background: var(--paper); }
+  .maplibregl-ctrl-attrib { display:none; }
+  .maplibregl-ctrl-group { background: var(--paper); box-shadow: none; border: 1px solid var(--rule); border-radius: 2px; }
+  .maplibregl-ctrl-group button + button { border-top: 1px solid var(--rule); }
+  .maplibregl-ctrl-group button span { filter: sepia(1) saturate(.4) brightness(.5); }
+  .maplibregl-ctrl-bottom-right { bottom: calc(env(safe-area-inset-bottom) + 76px); }
+
+  .plate-title {
+    position:absolute; left: max(18px, env(safe-area-inset-left)); top: max(16px, env(safe-area-inset-top));
+    pointer-events:none; max-width: 72vw;
+  }
+  .plate-title h1 { margin:0; font-weight:500; font-size: clamp(22px, 3.4vw, 34px); letter-spacing:.14em; text-transform:uppercase; line-height:1.05; }
+  .plate-title .sub { margin: 6px 0 0; font-style: italic; font-size: clamp(13px, 1.6vw, 16px); color: var(--ink-soft); letter-spacing:.02em; }
+  .plate-title .sub b { font-style: normal; font-weight: 500; letter-spacing:.12em; font-size:.85em; text-transform:uppercase; }
+
+  .bar {
+    position:absolute; left:50%; transform:translateX(-50%);
+    bottom: max(14px, env(safe-area-inset-bottom)); width: min(560px, calc(100% - 28px));
+    background: color-mix(in srgb, var(--paper) 88%, white); border:1px solid var(--rule); border-radius:3px;
+    padding: 10px 14px 9px; display:flex; align-items:center; gap:14px;
+    box-shadow: 0 1px 0 rgba(255,255,255,.5) inset;
+  }
+  .bar .lab { font-size:12px; letter-spacing:.16em; text-transform:uppercase; color: var(--ink-soft); white-space:nowrap; }
+  .bar input[type=range] { flex:1; -webkit-appearance:none; appearance:none; height:2px; background: var(--ink-faint); outline:none; margin:0; }
+  .bar input[type=range]::-webkit-slider-thumb { -webkit-appearance:none; width:16px; height:16px; border-radius:50%; background: var(--paper); border:1.5px solid var(--ink); cursor:pointer; }
+  .bar input[type=range]::-moz-range-thumb { width:16px; height:16px; border-radius:50%; background: var(--paper); border:1.5px solid var(--ink); cursor:pointer; }
+  .bar .sep { width:1px; height:22px; background: var(--rule); }
+  .bar button {
+    font: inherit; font-size:12px; letter-spacing:.16em; text-transform:uppercase; color: var(--ink-soft);
+    background:none; border:none; padding:4px 2px; cursor:pointer; border-bottom:1px solid transparent;
+  }
+  .bar button.on { color: var(--accent); border-bottom-color: var(--accent); }
+  .bar .lab.lit { color: var(--ink); }
+
+  .colophon {
+    position:absolute; right: max(14px, env(safe-area-inset-right)); top: max(16px, env(safe-area-inset-top));
+    text-align:right; font-size:11.5px; line-height:1.45; color: var(--ink-faint); max-width: 26vw; pointer-events:none;
+  }
+  .colophon a { color: inherit; pointer-events:auto; }
+  @media (max-width: 640px) { .colophon { display:none; } .bar .lab.r { display:none; } }
+
+
+  /* entry panel */
+  .entry { position:absolute; top:0; right:0; bottom:0; width:min(420px, 100%); background: var(--paper);
+    border-left:1px solid var(--rule); transform: translateX(102%); transition: transform .28s ease; overflow-y:auto;
+    padding: calc(env(safe-area-inset-top) + 22px) 28px 40px 28px; box-sizing:border-box; z-index: 5; }
+  .entry.open { transform: none; }
+  body.entry-open .bar { left: calc((100% - 420px) / 2); }
+  @media (max-width: 640px) { body.entry-open .bar { display:none; } body.entry-open #map { bottom: 62vh; } body.entry-open .maplibregl-ctrl-bottom-right { display:none; } }
+  .entry .kicker { font-size:11.5px; letter-spacing:.18em; text-transform:uppercase; color: var(--accent); margin:0 0 8px; }
+  .entry h2 { margin:0 0 6px; font-weight:500; font-size:24px; line-height:1.15; letter-spacing:.01em; }
+  .entry .dates { font-style: italic; color: var(--ink-soft); font-size:14px; margin:0 0 18px; }
+  .entry h3 { font-weight:500; font-size:12.5px; letter-spacing:.16em; text-transform:uppercase; color: var(--ink-soft); margin:22px 0 6px; }
+  .entry p { font-size:16px; line-height:1.5; margin:0 0 12px; }
+  .entry ul { padding-left:18px; margin:0 0 12px; font-size:15px; line-height:1.45; }
+  .entry .sources { font-size:12.5px; color: var(--ink-faint); line-height:1.45; border-top:1px solid var(--rule); margin-top:22px; padding-top:12px; }
+  .entry .sources li { margin-bottom:4px; }
+  .entry .close { position:absolute; top: calc(env(safe-area-inset-top) + 14px); right:16px; font: inherit; font-size:12px; letter-spacing:.16em; text-transform:uppercase; color: var(--ink-soft); background:none; border:none; cursor:pointer; }
+  .entry .plain { font-style: italic; color: var(--ink-soft); }
+  .entry .conf { display:inline-block; font-size:11px; letter-spacing:.14em; text-transform:uppercase; border:1px solid var(--rule); padding:2px 7px; border-radius:2px; color: var(--ink-soft); margin-left:8px; vertical-align:middle; }
+  @media (max-width: 640px) {
+    .entry { top:auto; left:0; right:0; width:100%; max-height:62vh; border-left:none; border-top:1px solid var(--rule);
+      transform: translateY(102%); padding: 18px 20px calc(env(safe-area-inset-bottom) + 24px); }
+    .entry .close { top:12px; }
+  }
+  .credit { display:none; }
+  @media (max-width: 640px) { .plate-title .credit { display:block; margin:4px 0 0; font-size:11.5px; color: var(--ink-faint); }
+    .credit a { color:inherit; pointer-events:auto; } }
+</style>
+</head>
+<body>
+<div id="map"></div>
+
+<div class="plate-title">
+  <h1>Mills' Atlas</h1>
+  <p class="sub" id="plateList"></p>
+  <p class="credit">Plates: <a href="https://www.davidrumsey.com/">David Rumsey Map Collection</a>, <a href="https://creativecommons.org/licenses/by-nc-sa/3.0/">CC BY-NC-SA 3.0</a></p>
+</div>
+
+<div class="colophon">
+  Plates from the <a href="https://www.davidrumsey.com/">David Rumsey Map Collection</a>, clipped and warped here, under <a href="https://creativecommons.org/licenses/by-nc-sa/3.0/">CC BY-NC-SA 3.0</a>.<br>
+  Each plate georeferenced from 11–15 control points by thin-plate spline; local offsets of up to about a kilometre remain.<br>
+  Modern lines: US Census TIGER 2023, USGS GNIS.
+</div>
+
+
+<aside class="entry" id="entry" aria-live="polite">
+  <button class="close" id="entryClose">Close</button>
+  <p class="kicker" id="entryKicker"></p>
+  <h2 id="entryTitle"></h2>
+  <p class="dates" id="entryDates"></p>
+  <div id="entryBody"></div>
+  <div class="sources" id="entrySources"></div>
+</aside>
+
+<div class="bar">
+  <span class="lab" id="labPlate">Plate</span>
+  <input id="fade" type="range" min="0" max="100" value="100" aria-label="Fade between the 1825 plate and the modern map">
+  <span class="lab r" id="labToday">Today</span>
+  <span class="sep"></span>
+  <button id="toggleMills" class="on" title="Show mills from the plate">Mills <span id="millCount"></span></button>
+</div>
+
+<script>
+(async function () {
+  // glyphs shipped inside the page: the artifact host serves no .pbf files
+  maplibregl.addProtocol('glyphs', async (params) => {
+    const key = decodeURIComponent(params.url.replace('glyphs://', ''));
+    const b64 = (window.__GLYPHS || {})[key];
+    if (!b64) return { data: new ArrayBuffer(0) };
+    const bin = atob(b64); const u8 = new Uint8Array(bin.length);
+    for (let i = 0; i < bin.length; i++) u8[i] = bin.charCodeAt(i);
+    return { data: u8.buffer };
+  });
+  const [plates, features] = await Promise.all([
+    fetch('./plates.json').then(r => r.json()),
+    fetch('./features.json').then(r => r.json()).catch(() => ({type:'FeatureCollection', features:[]}))
+  ]);
+
+  document.getElementById('plateList').innerHTML = plates.map(p => `${p.title.replace(' District','')} <i>surveyed by ${p.surveyor}, ${p.surveyed}</i>`).join(' · ') + ' · <b>Improved for the Atlas, 1825</b>';
+  const map = window.__map = new maplibregl.Map({
+    container: 'map',
+    style: {
+      version: 8,
+      glyphs: 'glyphs://{fontstack}/{range}.pbf',
+      sources: {},
+      layers: [{ id: 'bg', type: 'background', paint: { 'background-color': '#ece3cf' } }]
+    },
+    bounds: (() => { const xs = [], ys = []; plates.forEach(p => p.coordinates.forEach(([x, y]) => { xs.push(x); ys.push(y); }));
+                     return [[Math.min(...xs), Math.min(...ys)], [Math.max(...xs), Math.max(...ys)]]; })(),
+    fitBoundsOptions: { padding: 24 },
+    attributionControl: false,
+    maxZoom: 16, minZoom: 7,
+    pitchWithRotate: false, dragRotate: false, touchPitch: false
+  });
+  map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'bottom-right');
+
+  map.on('load', () => {
+    // ---- modern basemap (owned data) ----
+    map.addSource('water_areas', { type: 'geojson', data: './basemap/water_areas.json' });
+    map.addSource('water_lines', { type: 'geojson', data: './basemap/water_lines.json' });
+    map.addSource('roads_local', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
+    map.addSource('roads_major', { type: 'geojson', data: './basemap/roads_major.json' });
+    map.addSource('counties',    { type: 'geojson', data: './basemap/counties.json' });
+    map.addSource('places',      { type: 'geojson', data: './basemap/places.json' });
+
+    map.addLayer({ id: 'water_areas', type: 'fill', source: 'water_areas',
+      paint: { 'fill-color': '#b9c4c2', 'fill-opacity': 0.9 } });
+    map.addLayer({ id: 'water_lines', type: 'line', source: 'water_lines',
+      paint: { 'line-color': '#8fa3a3', 'line-width': ['interpolate', ['linear'], ['zoom'], 8, 0.4, 13, 1.2, 16, 2] } });
+    map.addLayer({ id: 'roads_local', type: 'line', source: 'roads_local', minzoom: 10,
+      paint: { 'line-color': '#7a6c60', 'line-opacity': 0.55,
+               'line-width': ['interpolate', ['linear'], ['zoom'], 10, 0.3, 13, 0.8, 16, 1.6] } });
+    map.addLayer({ id: 'roads_major', type: 'line', source: 'roads_major',
+      paint: { 'line-color': '#5a4e44', 'line-opacity': 0.8,
+               'line-width': ['interpolate', ['linear'], ['zoom'], 8, 0.6, 13, 1.6, 16, 3] } });
+    map.addLayer({ id: 'counties', type: 'line', source: 'counties',
+      paint: { 'line-color': '#5a4e44', 'line-opacity': 0.5, 'line-dasharray': [4, 3], 'line-width': 0.8 } });
+    map.addLayer({ id: 'places', type: 'symbol', source: 'places', minzoom: 9.5,
+      layout: { 'text-field': ['get', 'n'], 'text-font': ['Open Sans Italic'], 'text-size': 12, 'text-letter-spacing': 0.04,
+                'text-anchor': 'top', 'text-offset': [0, 0.3] },
+      paint: { 'text-color': '#5a4e44', 'text-halo-color': '#ece3cf', 'text-halo-width': 1.2 } });
+
+    // local roads are ~9 MB: fetch them only when someone zooms in far enough to see them
+    let localLoaded = false;
+    const maybeLoadLocal = () => { if (!localLoaded && map.getZoom() >= 9.5) { localLoaded = true; map.getSource('roads_local').setData('./basemap/roads_local.json'); } };
+    map.on('zoomend', maybeLoadLocal); maybeLoadLocal();
+
+    // ---- the 1825 plates ----
+    const plateIds = [];
+    plates.forEach(p => {
+      const id = 'plate-' + p.id; plateIds.push(id);
+      map.addSource(id, { type: 'image', url: './' + p.image, coordinates: p.coordinates });
+      map.addLayer({ id, type: 'raster', source: id, paint: { 'raster-opacity': 1, 'raster-fade-duration': 0, 'raster-resampling': 'linear' } });
+    });
+
+    // ---- extracted features (mills first) ----
+    map.addSource('features', { type: 'geojson', data: features });
+    map.addLayer({ id: 'mills', type: 'circle', source: 'features', filter: ['==', ['get', 'kind'], 'mill'],
+      paint: { 'circle-radius': ['interpolate', ['linear'], ['zoom'], 8, 3, 14, 7],
+               'circle-color': '#8a3b2a', 'circle-opacity': 0.85,
+               'circle-stroke-color': '#ece3cf', 'circle-stroke-width': 1.2 } });
+    map.addLayer({ id: 'mills-entry-ring', type: 'circle', source: 'features',
+      filter: ['all', ['==', ['get', 'kind'], 'mill'], ['has', 'entry_html']],
+      paint: { 'circle-radius': ['interpolate', ['linear'], ['zoom'], 8, 7, 14, 13], 'circle-color': 'rgba(0,0,0,0)',
+               'circle-stroke-color': '#8a3b2a', 'circle-stroke-width': 1, 'circle-stroke-opacity': 0.7 } });
+    map.addLayer({ id: 'mill-labels', type: 'symbol', source: 'features', filter: ['==', ['get', 'kind'], 'mill'], minzoom: 11,
+      layout: { 'text-field': ['get', 'name'], 'text-font': ['Open Sans Italic'], 'text-size': 12,
+                'text-anchor': 'left', 'text-offset': [0.8, 0] },
+      paint: { 'text-color': '#8a3b2a', 'text-halo-color': '#ece3cf', 'text-halo-width': 1.4 } });
+
+    const panel = document.getElementById('entry');
+    const showEntry = (p, lngLat) => {
+      const title = p.title || 'Mill';
+      document.getElementById('entryKicker').textContent = `Mill · ${p.district || ''}, ${p.surveyed || ''}`;
+      document.getElementById('entryTitle').innerHTML = title + (p.confidence ? `<span class="conf">${p.confidence}</span>` : '');
+      document.getElementById('entryDates').textContent = p.note ? `On the plate: ${p.note}` : '';
+      let srcs = []; try { srcs = JSON.parse(p.sources || '[]'); } catch (e) {}
+      if (p.entry_html) {
+        document.getElementById('entryBody').innerHTML = p.entry_html;
+        document.getElementById('entrySources').innerHTML = srcs.length ? '<ul>' + srcs.map(x => `<li>${x}</li>`).join('') + '</ul>' : '';
+      } else {
+        document.getElementById('entryBody').innerHTML = '<p class="plain">Marked on the 1825 plate. No entry written yet.</p>';
+        document.getElementById('entrySources').innerHTML = '';
+      }
+      panel.classList.add('open'); document.body.classList.add('entry-open'); panel.scrollTop = 0;
+      const narrow = window.innerWidth <= 640;
+      if (narrow) { map.resize(); map.jumpTo({ center: lngLat }); } else map.easeTo({ center: lngLat, offset: [-210, 0], duration: 500 });
+    };
+    const closeEntry = () => { panel.classList.remove('open'); document.body.classList.remove('entry-open'); map.resize(); };
+    document.getElementById('entryClose').addEventListener('click', closeEntry);
+    map.on('click', 'mills', e => { e.preventDefault(); showEntry(e.features[0].properties, e.features[0].geometry.coordinates); });
+    map.on('click', e => { if (e.defaultPrevented) return; const hits = map.queryRenderedFeatures(e.point, { layers: ['mills'] }); if (!hits.length && panel.classList.contains('open')) closeEntry(); });
+    map.on('mouseenter', 'mills', () => map.getCanvas().style.cursor = 'pointer');
+    map.on('mouseleave', 'mills', () => map.getCanvas().style.cursor = '');
+
+    // ---- controls ----
+    const fade = document.getElementById('fade');
+    const labP = document.getElementById('labPlate'), labT = document.getElementById('labToday');
+    const apply = () => {
+      const v = fade.value / 100;
+      plateIds.forEach(id => map.setPaintProperty(id, 'raster-opacity', v));
+      labP.classList.toggle('lit', v >= 0.5); labT.classList.toggle('lit', v < 0.5);
+    };
+    fade.addEventListener('input', apply);
+    try { const v = localStorage.getItem('fade'); if (v !== null) { fade.value = v; apply(); } } catch (e) {}
+    fade.addEventListener('change', () => { try { localStorage.setItem('fade', fade.value); } catch (e) {} });
+
+    document.getElementById('millCount').textContent = features.features.filter(f => f.properties.kind === 'mill').length;
+    const tm = document.getElementById('toggleMills');
+    tm.addEventListener('click', () => {
+      const on = !tm.classList.contains('on');
+      tm.classList.toggle('on', on);
+      for (const id of ['mills', 'mills-entry-ring', 'mill-labels']) map.setLayoutProperty(id, 'visibility', on ? 'visible' : 'none');
+    });
+  });
+})();
+</script>
+</body>
+</html>

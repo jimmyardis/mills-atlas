@@ -1,0 +1,95 @@
+[
+ {
+  "id": "sumter",
+  "title": "Sumter District",
+  "surveyor": "S. H. Boykin",
+  "surveyed": "1821",
+  "atlas": "1825",
+  "order": 1,
+  "source": "David Rumsey Map Collection, list no. 2792.025 (IIIF RUMSEY~8~1~23878~860045), CC BY-NC-SA",
+  "gcps": 12,
+  "affine_rms_m": 3400,
+  "note": "Plate rotated about 17\u00b0 from north; survey distances drift regionally.",
+  "coordinates": [
+   [
+    -80.841536,
+    34.401486
+   ],
+   [
+    -79.76054,
+    34.401486
+   ],
+   [
+    -79.76054,
+    33.30892
+   ],
+   [
+    -80.841536,
+    33.30892
+   ]
+  ],
+  "image": "plates/sumter.webp"
+ },
+ {
+  "id": "kershaw",
+  "title": "Kershaw District",
+  "surveyor": "J. Boykin",
+  "surveyed": "1820",
+  "atlas": "1825",
+  "order": 2,
+  "source": "David Rumsey Map Collection list no. 2792.014 (IIIF RUMSEY~8~1~23867~860034), CC BY-NC-SA",
+  "gcps": 11,
+  "affine_rms_m": 820,
+  "note": "Cartouche credits J. Boykin, 1820; Waddell's payment records credit Stephen H. Boykin for Kershaw. Clipped on the south to the Sumter and Richland lines.",
+  "coordinates": [
+   [
+    -81.032445,
+    34.718295
+   ],
+   [
+    -80.157558,
+    34.718295
+   ],
+   [
+    -80.157558,
+    34.057252
+   ],
+   [
+    -81.032445,
+    34.057252
+   ]
+  ],
+  "image": "plates/kershaw.webp"
+ },
+ {
+  "id": "richland",
+  "title": "Richland District",
+  "surveyor": "Marmaduke Coate",
+  "surveyed": "1820",
+  "atlas": "1825",
+  "order": 3,
+  "source": "David Rumsey Map Collection, list no. 2792.023 (IIIF RUMSEY~8~1~23876~860043), CC BY-NC-SA",
+  "gcps": 15,
+  "affine_rms_m": 913,
+  "note": "Clipped on the northeast to the Kershaw line and on the east to the far bank of the Wateree and Santee.",
+  "coordinates": [
+   [
+    -81.266825,
+    34.281624
+   ],
+   [
+    -80.586082,
+    34.281624
+   ],
+   [
+    -80.586082,
+    33.704978
+   ],
+   [
+    -81.266825,
+    33.704978
+   ]
+  ],
+  "image": "plates/richland.webp"
+ }
+]

@@ -122,5 +122,36 @@
    ]
   ],
   "image": "plates/lexington.webp"
+ },
+ {
+  "id": "fairfield",
+  "title": "Fairfield District",
+  "surveyor": "John Allen Tharp",
+  "surveyed": "1819",
+  "atlas": "1825",
+  "order": 5,
+  "source": "David Rumsey Map Collection, list no. 2792.010 (IIIF RUMSEY~8~1~23863~860030), CC BY-NC-SA",
+  "gcps": 16,
+  "affine_rms_m": 809,
+  "note": "Cartouche reads Surveyed by John Allen Tharp, 1820; the survey date here follows the manifest. Clipped on the far bank of the Broad, on the far bank of the Catawba and Wateree, and just past the Chester, Kershaw and Richland lines.",
+  "coordinates": [
+   [
+    -81.430335,
+    34.57296
+   ],
+   [
+    -80.760803,
+    34.57296
+   ],
+   [
+    -80.760803,
+    34.170437
+   ],
+   [
+    -81.430335,
+    34.170437
+   ]
+  ],
+  "image": "plates/fairfield.webp"
  }
 ]

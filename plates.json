@@ -38,25 +38,25 @@
   "atlas": "1825",
   "order": 2,
   "source": "David Rumsey Map Collection list no. 2792.014 (IIIF RUMSEY~8~1~23867~860034), CC BY-NC-SA",
-  "gcps": 11,
-  "affine_rms_m": 820,
-  "note": "Cartouche credits J. Boykin, 1820; Waddell's payment records credit Stephen H. Boykin for Kershaw. Clipped on the south to the Sumter and Richland lines.",
+  "gcps": 13,
+  "affine_rms_m": 947,
+  "note": "Cartouche credits J. Boykin, 1820; Waddell's payment records credit Stephen H. Boykin for Kershaw. Clipped on the south to the Sumter and Richland lines. Perry corner and Pine Corner on the Richland line are shared control points with the Richland plate.",
   "coordinates": [
    [
     -81.032445,
-    34.718295
+    34.742817
    ],
    [
     -80.157558,
-    34.718295
+    34.742817
    ],
    [
     -80.157558,
-    34.057252
+    33.987187
    ],
    [
     -81.032445,
-    34.057252
+    33.987187
    ]
   ],
   "image": "plates/kershaw.webp"
@@ -91,5 +91,36 @@
    ]
   ],
   "image": "plates/richland.webp"
+ },
+ {
+  "id": "lexington",
+  "title": "Lexington District",
+  "surveyor": "Marmaduke Coate",
+  "surveyed": "1819",
+  "atlas": "1825",
+  "order": 4,
+  "source": "David Rumsey Map Collection, list no. 2792.016 (IIIF RUMSEY~8~1~23869~860036), CC BY-NC-SA",
+  "gcps": 16,
+  "affine_rms_m": 1362,
+  "note": "Cartouche reads Surveyed by M. Coate, 1820; the survey date here follows the manifest. Clipped on the far banks of the Broad, Congaree and North Edisto and of Big Beaver Creek, and on the Newberry, Edgefield and Orangeburgh lines. No control point in the southwest quarter.",
+  "coordinates": [
+   [
+    -81.541211,
+    34.304827
+   ],
+   [
+    -80.821445,
+    34.304827
+   ],
+   [
+    -80.821445,
+    33.635677
+   ],
+   [
+    -81.541211,
+    33.635677
+   ]
+  ],
+  "image": "plates/lexington.webp"
  }
 ]

@@ -40,7 +40,7 @@
   "source": "David Rumsey Map Collection list no. 2792.014 (IIIF RUMSEY~8~1~23867~860034), CC BY-NC-SA",
   "gcps": 13,
   "affine_rms_m": 947,
-  "note": "Cartouche credits J. Boykin, 1820; Waddell's payment records credit Stephen H. Boykin for Kershaw. Clipped on the south to the Sumter and Richland lines. Perry corner and Pine Corner on the Richland line are shared control points with the Richland plate.",
+  "note": "Cartouche credits J. Boykin, 1820; Waddell's payment records credit Stephen H. Boykin for Kershaw. Clipped on the south to the Sumter and Richland lines. Perry corner and Pine Corner on the Richland line are shared control points with the Richland plate. Two mills drawn north of the Lancaster line below Hanging Rock (k07, k08) are counted on the Lancaster plate (n21, n22).",
   "coordinates": [
    [
     -81.032445,
@@ -153,5 +153,36 @@
    ]
   ],
   "image": "plates/fairfield.webp"
+ },
+ {
+  "id": "lancaster",
+  "title": "Lancaster District",
+  "surveyor": "J. Boykin",
+  "surveyed": "1820",
+  "atlas": "1825",
+  "order": 6,
+  "source": "David Rumsey Map Collection, list no. 2792.015 (IIIF RUMSEY~8~1~23868~860035), CC BY-NC-SA",
+  "gcps": 16,
+  "affine_rms_m": 648,
+  "note": "Cartouche credits J. Boykin, 1820; Waddell's payment records credit Stephen H. Boykin. Clipped on the far bank of the Catawba and just past Sugar Creek, the North Carolina line, Lynches Creek and the Kershaw line. Kingsbury's Ferry is shared with the Fairfield plate and Harrison's Ford with the Kershaw plate.",
+  "coordinates": [
+   [
+    -80.913151,
+    35.077919
+   ],
+   [
+    -80.405854,
+    35.077919
+   ],
+   [
+    -80.405854,
+    34.455391
+   ],
+   [
+    -80.913151,
+    34.455391
+   ]
+  ],
+  "image": "plates/lancaster.webp"
  }
 ]

@@ -473,7 +473,7 @@
   "order": 16,
   "source": "David Rumsey Map Collection, list no. 2792.007 (IIIF RUMSEY~8~1~23860~860027), CC BY-NC-SA",
   "gcps": 20,
-  "affine_rms_m": 2151,
+  "affine_rms_m": 2091,
   "note": "Cartouche: Surveyed by Saml. A. Ruddock, 1820. Improved for Mills' Atlas, 1825. Engraved by H.S. Tanner & Assistants. The plate is turned so that the straight line N.52 E 37 M. 76 Ch. (Barnwell, then Orangeburgh) runs across the top. Clipped on that line, on Four Hole Swamp down to Four Hole Bridge, on the Charleston line S.49 E 21.5 to Windsor Hill and on to the Ashley, up the Ashley to Middleton's, along a dotted line west to Stono Swamp and down it, then the Stono, the New Cut, the Wadmalaw, the North Edisto, the Dawho and the South Edisto to its inlet (the far halves belong to Charleston), at sea and in St. Helena Sound, and on the Combahee and the Salkehatchie (Beaufort and Barnwell side). The ends of the top line, Windsor Hill, Rantowles and the Edisto inlets are shared with the Orangeburgh and Charleston plates. The survey is less true than its neighbours' (affine residuals of 2-3 km at Walterborough, Bay Point and the Salkehatchie corner); the thin-plate warp holds every control point.",
   "coordinates": [
    [
@@ -503,8 +503,8 @@
   "atlas": "1825",
   "order": 17,
   "source": "David Rumsey Map Collection, list no. 2792.003 (IIIF RUMSEY~8~1~23856~860023), CC BY-NC-SA",
-  "gcps": 12,
-  "affine_rms_m": 1638,
+  "gcps": 18,
+  "affine_rms_m": 1549,
   "note": "Cartouche: Surveyed by Thos. Anderson D.S. 1818. Improved for Mills' Atlas, 1825. Printed on two sheets; the western sheet is pasted on. Clipped on the South Edisto and the Edisto (Orangeburgh side), the Colleton line to the Salkehatchie at the lettered Corner of Colleton & Beaufort, the Beaufort line (N.52 E 40 Miles 30 Ch.) to the Savannah at the corner tree lettered Elm, the Savannah (Georgia side), and the Edgefield line (N.17 E 29 Ms 44 Ch.) from Silver Bluff to the South Edisto. The Edgefield line now runs through Aiken County (formed 1871), so it is not matched to any modern county line.",
   "coordinates": [
    [
@@ -535,7 +535,7 @@
   "order": 18,
   "source": "David Rumsey Map Collection, list no. 2792.004 (IIIF RUMSEY~8~1~23857~860024), CC BY-NC-SA",
   "gcps": 19,
-  "affine_rms_m": 1167,
+  "affine_rms_m": 1244,
   "note": "Cartouche: Surveyed by C. Vignoles & H. Ravenel, 1820. Improved for Mills' Atlas, 1825. Engd. by H.S. Tanner & Assistants. Clipped on the Barnwell line (dash-dot) from the Savannah by Mathew's Bluff to the Big Salkehatchie, on the Salkehatchie and the Combahee (Colleton side) to St. Helena Sound, at sea outside the surf, and on the Savannah (Georgia side). Both ends of the Barnwell line, and points at 25, 50 and 75 % along it, are shared with the Barnwell plate; the Combahee Ferry is shared with Colleton.",
   "coordinates": [
    [

@@ -308,5 +308,36 @@
    ]
   ],
   "image": "plates/williamsburgh.webp"
+ },
+ {
+  "id": "marion",
+  "title": "Marion District",
+  "surveyor": "Thomas Harllee",
+  "surveyed": "1818",
+  "atlas": "1825",
+  "order": 11,
+  "source": "David Rumsey Map Collection, list no. 2792.018 (IIIF RUMSEY~8~1~23871~860038), CC BY-NC-SA",
+  "gcps": 17,
+  "affine_rms_m": 1112,
+  "note": "Cartouche: Surveyed by Thos. Harlee D.S. 1818. One straight N.22 30 E line crosses the top of the plate: west of the Pee Dee it is the Darlington line (Lynches Creek at the Old Saw Mill Ferry to the Pee Dee at Black Creek), east of it the Marlborough line to the North Carolina corner. Clipped on the far banks of Lynches Creek, the Great Pee Dee below Lynches, the Little Pee Dee and the Lumber, and on the North Carolina line. The Old Saw Mill Ferry is shared with the Darlington and Williamsburgh plates, Black Creek mouth with Darlington, and Dubose's Ferry, Lynches mouth and Britton's Ferry with Williamsburgh.",
+  "coordinates": [
+   [
+    -79.800656,
+    34.624717
+   ],
+   [
+    -79.064936,
+    34.624717
+   ],
+   [
+    -79.064936,
+    33.683884
+   ],
+   [
+    -79.800656,
+    33.683884
+   ]
+  ],
+  "image": "plates/marion.webp"
  }
 ]

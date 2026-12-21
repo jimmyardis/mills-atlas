@@ -100,25 +100,25 @@
   "atlas": "1825",
   "order": 4,
   "source": "David Rumsey Map Collection, list no. 2792.016 (IIIF RUMSEY~8~1~23869~860036), CC BY-NC-SA",
-  "gcps": 16,
-  "affine_rms_m": 1362,
-  "note": "Cartouche reads Surveyed by M. Coate, 1820; the survey date here follows the manifest. Clipped on the far banks of the Broad, Congaree and North Edisto and of Big Beaver Creek, and on the Newberry, Edgefield and Orangeburgh lines. No control point in the southwest quarter.",
+  "gcps": 18,
+  "affine_rms_m": 1452,
+  "note": "Cartouche reads Surveyed by M. Coate, 1820; the survey date here follows the manifest. Clipped on the far banks of the Broad, Congaree and North Edisto and of Big Beaver Creek, and on the Newberry, Edgefield and Orangeburgh lines. The Horsepen Creek and Lightwood Knot Creek mouths on the North Edisto tie the southwest quarter to the Orangeburgh plate.",
   "coordinates": [
    [
-    -81.541211,
+    -81.57755,
     34.304827
    ],
    [
-    -80.821445,
+    -80.82124,
     34.304827
    ],
    [
-    -80.821445,
-    33.635677
+    -80.82124,
+    33.635946
    ],
    [
-    -81.541211,
-    33.635677
+    -81.57755,
+    33.635946
    ]
   ],
   "image": "plates/lexington.webp"
@@ -246,5 +246,36 @@
    ]
   ],
   "image": "plates/chesterfield.webp"
+ },
+ {
+  "id": "orangeburgh",
+  "title": "Orangeburgh District",
+  "surveyor": "B. Busby",
+  "surveyed": "1820",
+  "atlas": "1825",
+  "order": 9,
+  "source": "David Rumsey Map Collection, list no. 2792.021 (IIIF RUMSEY~8~1~23874~860041), CC BY-NC-SA",
+  "gcps": 17,
+  "affine_rms_m": 1209,
+  "note": "Cartouche: Surveyed by B. Busby, 1820 (Waddell: Benjamin Busbee, 1818). Printed on two sheets; the Rumsey scan shows them joined. Clipped on the far banks of the Congaree, Santee, Edisto and South Fork Edisto and just past the Charleston, Colleton, Edgefield and Lexington lines. The Colleton line (N.52 E) survives as the Orangeburg-Dorchester county line. The Big Beaver Creek mouth is shared with the Richland and Lexington plates, the Wateree-Congaree meeting with the Sumter and Richland plates, and the Black Creek, Cedar Creek and Pond Branch mouths on North Fork Edisto with the Lexington plate.",
+  "coordinates": [
+   [
+    -81.659323,
+    33.873511
+   ],
+   [
+    -80.314437,
+    33.873511
+   ],
+   [
+    -80.314437,
+    33.164615
+   ],
+   [
+    -81.659323,
+    33.164615
+   ]
+  ],
+  "image": "plates/orangeburgh.webp"
  }
 ]

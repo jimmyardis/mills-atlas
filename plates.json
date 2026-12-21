@@ -184,5 +184,36 @@
    ]
   ],
   "image": "plates/lancaster.webp"
+ },
+ {
+  "id": "darlington",
+  "title": "Darlington District",
+  "surveyor": "surveyor not named",
+  "surveyed": "1820",
+  "atlas": "1825",
+  "order": 7,
+  "source": "David Rumsey Map Collection, list no. 2792.008 (IIIF RUMSEY~8~1~23861~860028), CC BY-NC-SA",
+  "gcps": 15,
+  "affine_rms_m": 1944,
+  "note": "The plate names no surveyor; Waddell suggests John Lowery. Plate up is about N34W (the north arrow leans right). Clipped on the far banks of Lynches Creek and the Great Pee Dee and just past the Chesterfield and Marion lines. Spivey's and Newman's Ferries are shared with the Sumter plate and Tiller's Ferry with the Kershaw plate.",
+  "coordinates": [
+   [
+    -80.298396,
+    34.543354
+   ],
+   [
+    -79.605148,
+    34.543354
+   ],
+   [
+    -79.605148,
+    33.966172
+   ],
+   [
+    -80.298396,
+    33.966172
+   ]
+  ],
+  "image": "plates/darlington.webp"
  }
 ]

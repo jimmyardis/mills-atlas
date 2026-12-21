@@ -432,5 +432,36 @@
    ]
   ],
   "image": "plates/horry.webp"
+ },
+ {
+  "id": "charleston",
+  "title": "Charleston District",
+  "surveyor": "Charles Vignoles & Henry Ravenel",
+  "surveyed": "1820",
+  "atlas": "1825",
+  "order": 15,
+  "source": "David Rumsey Map Collection, list no. 2792.001 (IIIF RUMSEY~8~1~23854~860021), CC BY-NC-SA",
+  "gcps": 18,
+  "affine_rms_m": 1240,
+  "note": "Cartouche: Surveyed by Charles Vignoles & Henry Ravenel, 1820. Improved for Mills' Atlas, 1825. Engraved by H.S. Tanner & Assistants. The four sheets of the plate come already joined in the Rumsey scan. Clipped on the Santee and the South Santee (Sumter, Williamsburgh and Georgetown, far bank), the Orangeburgh line (N.52 E 11.67 from Nelson's Ferry to Four Hole Swamp), the western edge of Four Hole Swamp down to Four Holes Bridge, the Colleton line (N.49 W 21.5) to Windsor Hill, the short line down to the Ashley and up it past Middleton's, across to Stono Marsh, then down the Stono, the New Cut, the Wadmalaw River, the North Edisto, the Dawho and the South Edisto to its inlet (the far halves of those waters belong to Colleton), and at sea outside the engraved surf. The 1820 Colleton line is not a county line today (Dorchester County was formed in 1897), so its corners are matched to historical places, not to today's county corners. Nelson's Ferry and the Corner of Charleston & Colleton are shared with the Orangeburgh plate; Murray's (Gourdin's) and Lenud's ferries with Williamsburgh; Lenud's and Mazyck's ferries with Georgetown.",
+  "coordinates": [
+   [
+    -80.504457,
+    33.516544
+   ],
+   [
+    -79.273513,
+    33.516544
+   ],
+   [
+    -79.273513,
+    32.463119
+   ],
+   [
+    -80.504457,
+    32.463119
+   ]
+  ],
+  "image": "plates/charleston.webp"
  }
 ]

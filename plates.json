@@ -215,5 +215,36 @@
    ]
   ],
   "image": "plates/darlington.webp"
+ },
+ {
+  "id": "chesterfield",
+  "title": "Chesterfield District",
+  "surveyor": "John Lowry",
+  "surveyed": "1819",
+  "atlas": "1825",
+  "order": 8,
+  "source": "David Rumsey Map Collection, list no. 2792.006 (IIIF RUMSEY~8~1~23859~860026), CC BY-NC-SA",
+  "gcps": 15,
+  "affine_rms_m": 1217,
+  "note": "Cartouche: Surveyed by John Lowry, 1819 (Waddell: John Lowery). Clipped on the far banks of Lynches Creek and the Great Pee Dee and just past the Line Marked in 1764 and the Darlington line. Harrison's Ford is shared with the Kershaw and Lancaster plates, Griffin's Ford and the 1764 line's corner on Lynches Creek with Lancaster, Tiller's Ferry with Kershaw and Darlington, and the Head of Cedar Creek and Pouncey's Ferry with Darlington.",
+  "coordinates": [
+   [
+    -80.564351,
+    34.819168
+   ],
+   [
+    -79.806425,
+    34.819168
+   ],
+   [
+    -79.806425,
+    34.364728
+   ],
+   [
+    -80.564351,
+    34.364728
+   ]
+  ],
+  "image": "plates/chesterfield.webp"
  }
 ]

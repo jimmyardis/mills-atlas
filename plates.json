@@ -472,8 +472,8 @@
   "atlas": "1825",
   "order": 16,
   "source": "David Rumsey Map Collection, list no. 2792.007 (IIIF RUMSEY~8~1~23860~860027), CC BY-NC-SA",
-  "gcps": 15,
-  "affine_rms_m": 2215,
+  "gcps": 20,
+  "affine_rms_m": 2151,
   "note": "Cartouche: Surveyed by Saml. A. Ruddock, 1820. Improved for Mills' Atlas, 1825. Engraved by H.S. Tanner & Assistants. The plate is turned so that the straight line N.52 E 37 M. 76 Ch. (Barnwell, then Orangeburgh) runs across the top. Clipped on that line, on Four Hole Swamp down to Four Hole Bridge, on the Charleston line S.49 E 21.5 to Windsor Hill and on to the Ashley, up the Ashley to Middleton's, along a dotted line west to Stono Swamp and down it, then the Stono, the New Cut, the Wadmalaw, the North Edisto, the Dawho and the South Edisto to its inlet (the far halves belong to Charleston), at sea and in St. Helena Sound, and on the Combahee and the Salkehatchie (Beaufort and Barnwell side). The ends of the top line, Windsor Hill, Rantowles and the Edisto inlets are shared with the Orangeburgh and Charleston plates. The survey is less true than its neighbours' (affine residuals of 2-3 km at Walterborough, Bay Point and the Salkehatchie corner); the thin-plate warp holds every control point.",
   "coordinates": [
    [
@@ -481,16 +481,16 @@
     33.339619
    ],
    [
-    -80.070893,
+    -80.070785,
     33.339619
    ],
    [
-    -80.070893,
-    32.42595
+    -80.070785,
+    32.425404
    ],
    [
     -81.084516,
-    32.42595
+    32.425404
    ]
   ],
   "image": "plates/colleton.webp"
@@ -509,21 +509,52 @@
   "coordinates": [
    [
     -81.865095,
-    33.539411
+    33.578269
    ],
    [
-    -80.787979,
-    33.539411
+    -80.788087,
+    33.578269
    ],
    [
-    -80.787979,
-    32.923653
+    -80.788087,
+    32.816324
    ],
    [
     -81.865095,
-    32.923653
+    32.816324
    ]
   ],
   "image": "plates/barnwell.webp"
+ },
+ {
+  "id": "beaufort",
+  "title": "Beaufort District",
+  "surveyor": "C. Vignoles & H. Ravenel",
+  "surveyed": "1820",
+  "atlas": "1825",
+  "order": 18,
+  "source": "David Rumsey Map Collection, list no. 2792.004 (IIIF RUMSEY~8~1~23857~860024), CC BY-NC-SA",
+  "gcps": 19,
+  "affine_rms_m": 1167,
+  "note": "Cartouche: Surveyed by C. Vignoles & H. Ravenel, 1820. Improved for Mills' Atlas, 1825. Engd. by H.S. Tanner & Assistants. Clipped on the Barnwell line (dash-dot) from the Savannah by Mathew's Bluff to the Big Salkehatchie, on the Salkehatchie and the Combahee (Colleton side) to St. Helena Sound, at sea outside the surf, and on the Savannah (Georgia side). Both ends of the Barnwell line, and points at 25, 50 and 75 % along it, are shared with the Barnwell plate; the Combahee Ferry is shared with Colleton.",
+  "coordinates": [
+   [
+    -81.433071,
+    33.039271
+   ],
+   [
+    -80.352182,
+    33.039271
+   ],
+   [
+    -80.352182,
+    32.016356
+   ],
+   [
+    -81.433071,
+    32.016356
+   ]
+  ],
+  "image": "plates/beaufort.webp"
  }
 ]

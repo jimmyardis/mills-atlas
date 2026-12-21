@@ -8,24 +8,24 @@
   "order": 1,
   "source": "David Rumsey Map Collection, list no. 2792.025 (IIIF RUMSEY~8~1~23878~860045), CC BY-NC-SA",
   "gcps": 12,
-  "affine_rms_m": 3400,
+  "affine_rms_m": 1433,
   "note": "Plate rotated about 17\u00b0 from north; survey distances drift regionally.",
   "coordinates": [
    [
-    -80.841536,
-    34.401486
+    -80.851754,
+    34.389656
    ],
    [
-    -79.76054,
-    34.401486
+    -79.710499,
+    34.389656
    ],
    [
-    -79.76054,
-    33.30892
+    -79.710499,
+    33.311172
    ],
    [
-    -80.841536,
-    33.30892
+    -80.851754,
+    33.311172
    ]
   ],
   "image": "plates/sumter.webp"
@@ -194,24 +194,24 @@
   "order": 7,
   "source": "David Rumsey Map Collection, list no. 2792.008 (IIIF RUMSEY~8~1~23861~860028), CC BY-NC-SA",
   "gcps": 15,
-  "affine_rms_m": 1944,
+  "affine_rms_m": 1328,
   "note": "The plate names no surveyor; Waddell suggests John Lowery. Plate up is about N34W (the north arrow leans right). Clipped on the far banks of Lynches Creek and the Great Pee Dee and just past the Chesterfield and Marion lines. Spivey's and Newman's Ferries are shared with the Sumter plate and Tiller's Ferry with the Kershaw plate.",
   "coordinates": [
    [
-    -80.298396,
-    34.543354
+    -80.298504,
+    34.543381
    ],
    [
-    -79.605148,
-    34.543354
+    -79.60407,
+    34.543381
    ],
    [
-    -79.605148,
-    33.966172
+    -79.60407,
+    33.967719
    ],
    [
-    -80.298396,
-    33.966172
+    -80.298504,
+    33.967719
    ]
   ],
   "image": "plates/darlington.webp"
@@ -277,5 +277,36 @@
    ]
   ],
   "image": "plates/orangeburgh.webp"
+ },
+ {
+  "id": "williamsburgh",
+  "title": "Williamsburgh District",
+  "surveyor": "J. Harllee",
+  "surveyed": "1820",
+  "atlas": "1825",
+  "order": 10,
+  "source": "David Rumsey Map Collection, list no. 2792.027 (IIIF RUMSEY~8~1~23880~860047), CC BY-NC-SA",
+  "gcps": 18,
+  "affine_rms_m": 1115,
+  "note": "Cartouche: Surveyed by I. Harlee, 1820 (Waddell: John Harllee, 1819). Plate up is about N65W: the Sumter line (N.22 30 E) runs across the top and the north arrow points to the upper right. Clipped on the far banks of the Santee, Lynches Creek and the Great Pee Dee, just past the Sumter line and a little south of the road from Lenud's Ferry to Britton's Ferry, which today's Georgetown-Williamsburg line still follows. The Santee end of the Sumter line is shared with the Sumter plate, the Old Saw Mill Ferry with the Darlington plate, and the Corner of Darlington & Sumter with both.",
+  "coordinates": [
+   [
+    -80.106709,
+    34.05936
+   ],
+   [
+    -79.296823,
+    34.05936
+   ],
+   [
+    -79.296823,
+    33.291917
+   ],
+   [
+    -80.106709,
+    33.291917
+   ]
+  ],
+  "image": "plates/williamsburgh.webp"
  }
 ]

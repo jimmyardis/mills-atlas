@@ -370,5 +370,67 @@
    ]
   ],
   "image": "plates/marlborough.webp"
+ },
+ {
+  "id": "georgetown",
+  "title": "Georgetown District",
+  "surveyor": "William Hemingway",
+  "surveyed": "1820",
+  "atlas": "1825",
+  "order": 13,
+  "source": "David Rumsey Map Collection, list no. 2792.012 (IIIF RUMSEY~8~1~23865~860032), CC BY-NC-SA",
+  "gcps": 14,
+  "affine_rms_m": 1354,
+  "note": "Cartouche: Surveyed by Wm. Hemingway, 1820. Improved for Mills' Atlas, 1825. The Williamsburgh side is the road from Lenud's Ferry by Potato Ferry and the Black Mingo bridge to Bradley & Britton's Ferry; the Horry side is Bull Creek, the Waccamaw round Bull Island and a marked line N.86 30 E 5.67 from the Waccamaw to a Cedar Post on the beach. Clipped on the far banks of the Great Pee Dee and the South Santee and at the shore. Lenud's, Potato and Britton's ferries are shared with the Williamsburgh plate.",
+  "coordinates": [
+   [
+    -79.680738,
+    33.794108
+   ],
+   [
+    -78.996437,
+    33.794108
+   ],
+   [
+    -78.996437,
+    33.111741
+   ],
+   [
+    -79.680738,
+    33.111741
+   ]
+  ],
+  "image": "plates/georgetown.webp"
+ },
+ {
+  "id": "horry",
+  "title": "Horry District",
+  "surveyor": "Harlee",
+  "surveyed": "1820",
+  "atlas": "1825",
+  "order": 14,
+  "source": "David Rumsey Map Collection, list no. 2792.013 (IIIF RUMSEY~8~1~23866~860033), CC BY-NC-SA",
+  "gcps": 17,
+  "affine_rms_m": 1563,
+  "note": "Cartouche: Surveyed by Harlee, 1820. Improved for Mills' Atlas 1825. The cartouche gives only the surname; Waddell attributes the survey to Thomas Harllee (1818). The plate is turned so that the North Carolina line (S.47 30 E 42 1/3) runs straight across the top. Clipped on the North Carolina line, at the sea outside the engraved surf, on the line N.86 30 E 5.67 from the Cedar Post, and down the middle of Prince's Creek, the Waccamaw, Bull Creek, the Great Pee Dee, the Little Pee Dee and the Lumber, whose far halves the Georgetown and Marion plates carry. Newson's, Floyd's, Grice's and Gallivant's ferries and the Lumber and Little Pee Dee mouths are shared with the Marion plate; the Little Pee Dee mouth, the Cedar Post and the Waccamaw end of the line with Georgetown. No named place on the beach could be matched with confidence, so four control points are spaced along the shore in proportion on the plate and on today's coast.",
+  "coordinates": [
+   [
+    -79.34246,
+    34.301308
+   ],
+   [
+    -78.528802,
+    34.301308
+   ],
+   [
+    -78.528802,
+    33.563711
+   ],
+   [
+    -79.34246,
+    33.563711
+   ]
+  ],
+  "image": "plates/horry.webp"
  }
 ]

@@ -463,5 +463,36 @@
    ]
   ],
   "image": "plates/charleston.webp"
+ },
+ {
+  "id": "colleton",
+  "title": "Colleton District",
+  "surveyor": "Saml. A. Ruddock",
+  "surveyed": "1820",
+  "atlas": "1825",
+  "order": 16,
+  "source": "David Rumsey Map Collection, list no. 2792.007 (IIIF RUMSEY~8~1~23860~860027), CC BY-NC-SA",
+  "gcps": 15,
+  "affine_rms_m": 2215,
+  "note": "Cartouche: Surveyed by Saml. A. Ruddock, 1820. Improved for Mills' Atlas, 1825. Engraved by H.S. Tanner & Assistants. The plate is turned so that the straight line N.52 E 37 M. 76 Ch. (Barnwell, then Orangeburgh) runs across the top. Clipped on that line, on Four Hole Swamp down to Four Hole Bridge, on the Charleston line S.49 E 21.5 to Windsor Hill and on to the Ashley, up the Ashley to Middleton's, along a dotted line west to Stono Swamp and down it, then the Stono, the New Cut, the Wadmalaw, the North Edisto, the Dawho and the South Edisto to its inlet (the far halves belong to Charleston), at sea and in St. Helena Sound, and on the Combahee and the Salkehatchie (Beaufort and Barnwell side). The ends of the top line, Windsor Hill, Rantowles and the Edisto inlets are shared with the Orangeburgh and Charleston plates. The survey is less true than its neighbours' (affine residuals of 2-3 km at Walterborough, Bay Point and the Salkehatchie corner); the thin-plate warp holds every control point.",
+  "coordinates": [
+   [
+    -81.084516,
+    33.339619
+   ],
+   [
+    -80.070893,
+    33.339619
+   ],
+   [
+    -80.070893,
+    32.425859
+   ],
+   [
+    -81.084516,
+    32.425859
+   ]
+  ],
+  "image": "plates/colleton.webp"
  }
 ]

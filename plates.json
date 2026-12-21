@@ -317,12 +317,12 @@
   "atlas": "1825",
   "order": 11,
   "source": "David Rumsey Map Collection, list no. 2792.018 (IIIF RUMSEY~8~1~23871~860038), CC BY-NC-SA",
-  "gcps": 17,
-  "affine_rms_m": 1112,
+  "gcps": 20,
+  "affine_rms_m": 1038,
   "note": "Cartouche: Surveyed by Thos. Harlee D.S. 1818. One straight N.22 30 E line crosses the top of the plate: west of the Pee Dee it is the Darlington line (Lynches Creek at the Old Saw Mill Ferry to the Pee Dee at Black Creek), east of it the Marlborough line to the North Carolina corner. Clipped on the far banks of Lynches Creek, the Great Pee Dee below Lynches, the Little Pee Dee and the Lumber, and on the North Carolina line. The Old Saw Mill Ferry is shared with the Darlington and Williamsburgh plates, Black Creek mouth with Darlington, and Dubose's Ferry, Lynches mouth and Britton's Ferry with Williamsburgh.",
   "coordinates": [
    [
-    -79.800656,
+    -79.800764,
     34.624717
    ],
    [
@@ -334,10 +334,41 @@
     33.683884
    ],
    [
-    -79.800656,
+    -79.800764,
     33.683884
    ]
   ],
   "image": "plates/marion.webp"
+ },
+ {
+  "id": "marlborough",
+  "title": "Marlborough District",
+  "surveyor": "surveyor not named",
+  "surveyed": "undated",
+  "atlas": "1825",
+  "order": 12,
+  "source": "David Rumsey Map Collection, list no. 2792.019 (IIIF RUMSEY~8~1~23872~860039), CC BY-NC-SA",
+  "gcps": 16,
+  "affine_rms_m": 1261,
+  "note": "The cartouche names no surveyor and no survey year (Waddell: probably Thomas Harllee). Plate up is about N35W. Walled by the Line marked in 1764 from Parker's Ferry to Lightwood Post, the North Carolina line (S.47 30 E) to the Dead pine, and the N.22 30 E Marion line to the Pee Dee at Black Creek; clipped on the far bank of the Great Pee Dee. Parker's Ferry and Thompson's Creek are shared with the Chesterfield plate, Pouncey's Ferry with Chesterfield and Darlington, Cashua Ferry with Darlington, the Dead pine with Marion, and Black Creek mouth with Darlington and Marion.",
+  "coordinates": [
+   [
+    -79.940643,
+    34.814782
+   ],
+   [
+    -79.446605,
+    34.814782
+   ],
+   [
+    -79.446605,
+    34.273065
+   ],
+   [
+    -79.940643,
+    34.273065
+   ]
+  ],
+  "image": "plates/marlborough.webp"
  }
 ]

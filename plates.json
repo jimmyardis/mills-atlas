@@ -486,13 +486,44 @@
    ],
    [
     -80.070893,
-    32.425859
+    32.42595
    ],
    [
     -81.084516,
-    32.425859
+    32.42595
    ]
   ],
   "image": "plates/colleton.webp"
+ },
+ {
+  "id": "barnwell",
+  "title": "Barnwell District",
+  "surveyor": "Thos. Anderson",
+  "surveyed": "1818",
+  "atlas": "1825",
+  "order": 17,
+  "source": "David Rumsey Map Collection, list no. 2792.003 (IIIF RUMSEY~8~1~23856~860023), CC BY-NC-SA",
+  "gcps": 12,
+  "affine_rms_m": 1638,
+  "note": "Cartouche: Surveyed by Thos. Anderson D.S. 1818. Improved for Mills' Atlas, 1825. Printed on two sheets; the western sheet is pasted on. Clipped on the South Edisto and the Edisto (Orangeburgh side), the Colleton line to the Salkehatchie at the lettered Corner of Colleton & Beaufort, the Beaufort line (N.52 E 40 Miles 30 Ch.) to the Savannah at the corner tree lettered Elm, the Savannah (Georgia side), and the Edgefield line (N.17 E 29 Ms 44 Ch.) from Silver Bluff to the South Edisto. The Edgefield line now runs through Aiken County (formed 1871), so it is not matched to any modern county line.",
+  "coordinates": [
+   [
+    -81.865095,
+    33.539411
+   ],
+   [
+    -80.787979,
+    33.539411
+   ],
+   [
+    -80.787979,
+    32.923653
+   ],
+   [
+    -81.865095,
+    32.923653
+   ]
+  ],
+  "image": "plates/barnwell.webp"
  }
 ]

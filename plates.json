@@ -100,24 +100,24 @@
   "atlas": "1825",
   "order": 4,
   "source": "David Rumsey Map Collection, list no. 2792.016 (IIIF RUMSEY~8~1~23869~860036), CC BY-NC-SA",
-  "gcps": 18,
-  "affine_rms_m": 1452,
+  "gcps": 19,
+  "affine_rms_m": 1424,
   "note": "Cartouche reads Surveyed by M. Coate, 1820; the survey date here follows the manifest. Clipped on the far banks of the Broad, Congaree and North Edisto and of Big Beaver Creek, and on the Newberry, Edgefield and Orangeburgh lines. The Horsepen Creek and Lightwood Knot Creek mouths on the North Edisto tie the southwest quarter to the Orangeburgh plate.",
   "coordinates": [
    [
-    -81.57755,
+    -81.569326,
     34.304827
    ],
    [
-    -80.82124,
+    -80.821317,
     34.304827
    ],
    [
-    -80.82124,
+    -80.821317,
     33.635946
    ],
    [
-    -81.57755,
+    -81.569326,
     33.635946
    ]
   ],
@@ -255,25 +255,25 @@
   "atlas": "1825",
   "order": 9,
   "source": "David Rumsey Map Collection, list no. 2792.021 (IIIF RUMSEY~8~1~23874~860041), CC BY-NC-SA",
-  "gcps": 17,
-  "affine_rms_m": 1209,
+  "gcps": 19,
+  "affine_rms_m": 1146,
   "note": "Cartouche: Surveyed by B. Busby, 1820 (Waddell: Benjamin Busbee, 1818). Printed on two sheets; the Rumsey scan shows them joined. Clipped on the far banks of the Congaree, Santee, Edisto and South Fork Edisto and just past the Charleston, Colleton, Edgefield and Lexington lines. The Colleton line (N.52 E) survives as the Orangeburg-Dorchester county line. The Big Beaver Creek mouth is shared with the Richland and Lexington plates, the Wateree-Congaree meeting with the Sumter and Richland plates, and the Black Creek, Cedar Creek and Pond Branch mouths on North Fork Edisto with the Lexington plate.",
   "coordinates": [
    [
-    -81.659323,
-    33.873511
+    -81.643334,
+    33.888678
    ],
    [
-    -80.314437,
-    33.873511
+    -80.31451,
+    33.888678
    ],
    [
-    -80.314437,
-    33.164615
+    -80.31451,
+    33.164477
    ],
    [
-    -81.659323,
-    33.164615
+    -81.643334,
+    33.164477
    ]
   ],
   "image": "plates/orangeburgh.webp"
@@ -503,25 +503,25 @@
   "atlas": "1825",
   "order": 17,
   "source": "David Rumsey Map Collection, list no. 2792.003 (IIIF RUMSEY~8~1~23856~860023), CC BY-NC-SA",
-  "gcps": 18,
-  "affine_rms_m": 1549,
+  "gcps": 19,
+  "affine_rms_m": 1655,
   "note": "Cartouche: Surveyed by Thos. Anderson D.S. 1818. Improved for Mills' Atlas, 1825. Printed on two sheets; the western sheet is pasted on. Clipped on the South Edisto and the Edisto (Orangeburgh side), the Colleton line to the Salkehatchie at the lettered Corner of Colleton & Beaufort, the Beaufort line (N.52 E 40 Miles 30 Ch.) to the Savannah at the corner tree lettered Elm, the Savannah (Georgia side), and the Edgefield line (N.17 E 29 Ms 44 Ch.) from Silver Bluff to the South Edisto. The Edgefield line now runs through Aiken County (formed 1871), so it is not matched to any modern county line.",
   "coordinates": [
    [
-    -81.865095,
-    33.578269
+    -81.864772,
+    33.726183
    ],
    [
-    -80.788087,
-    33.578269
+    -80.787979,
+    33.726183
    ],
    [
-    -80.788087,
-    32.816324
+    -80.787979,
+    32.816088
    ],
    [
-    -81.865095,
-    32.816324
+    -81.864772,
+    32.816088
    ]
   ],
   "image": "plates/barnwell.webp"
@@ -556,5 +556,36 @@
    ]
   ],
   "image": "plates/beaufort.webp"
+ },
+ {
+  "id": "edgefield",
+  "title": "Edgefield District",
+  "surveyor": "Thos. Anderson",
+  "surveyed": "1818",
+  "atlas": "1825",
+  "order": 19,
+  "source": "David Rumsey Map Collection, list no. 2792.009 (IIIF RUMSEY~8~1~23862~860029), CC BY-NC-SA",
+  "gcps": 28,
+  "affine_rms_m": 1011,
+  "note": "Cartouche: Surveyed by Thos. Anderson, 1817. Improved for Mills' Atlas, 1825. The plate is engraved turned about 70 degrees, with the Abbeville line at the top. Clipped on the Abbeville line (N.34 E 14.60, then N.40 E 19.48) from the Savannah at Double R.O. to the Saluda by Island Ford; the Saluda (Newberry side); the straight line N.17 E 55.76 shared with Lexington, Orangeburgh and Barnwell, from the Saluda at Rocky Creek to the Savannah by Silver Bluff; and the Savannah (Georgia side). Corners on that line are pinned from the neighbouring plates' warps.",
+  "coordinates": [
+   [
+    -82.377696,
+    34.203672
+   ],
+   [
+    -81.462492,
+    34.203672
+   ],
+   [
+    -81.462492,
+    33.311405
+   ],
+   [
+    -82.377696,
+    33.311405
+   ]
+  ],
+  "image": "plates/edgefield.webp"
  }
 ]

@@ -54,6 +54,11 @@
   .dist-menu li.all { border-bottom: 1px solid var(--rule); margin-bottom: 4px; padding-bottom: 4px; }
   .plate-title .sub b { font-style: normal; font-weight: 500; letter-spacing:.12em; font-size:.85em; text-transform:uppercase; }
 
+  /* keep the title and credits legible where the map runs under them */
+  .plate-title h1, .plate-title .sub, .dist-btn, .plate-title .credit { width: fit-content; }
+  .plate-title h1, .plate-title .sub, .dist-btn, .plate-title .credit, .colophon {
+    background: rgba(236,227,207,.82); box-shadow: 0 0 0 5px rgba(236,227,207,.82); border-radius: 2px; }
+
   .bar {
     position:absolute; left:50%; transform:translateX(-50%);
     bottom: max(14px, env(safe-area-inset-bottom)); width: min(560px, calc(100% - 28px));
@@ -75,7 +80,7 @@
 
   .colophon {
     position:absolute; right: max(14px, env(safe-area-inset-right)); top: max(16px, env(safe-area-inset-top));
-    text-align:right; font-size:11.5px; line-height:1.45; color: var(--ink-faint); max-width: 26vw; pointer-events:none;
+    text-align:right; font-size:11.5px; line-height:1.45; color: var(--ink-soft); max-width: 26vw; pointer-events:none;
   }
   .colophon a { color: inherit; pointer-events:auto; }
   @media (max-width: 640px) { .colophon { display:none; } .bar .lab.r { display:none; } }
@@ -138,7 +143,7 @@
 
 <div class="bar">
   <span class="lab" id="labPlate">Plate</span>
-  <input id="fade" type="range" min="0" max="100" value="100" aria-label="Fade between the 1825 plate and the modern map">
+  <input id="fade" type="range" min="0" max="100" value="0" aria-label="Fade between the 1825 plate and the modern map">
   <span class="lab r" id="labToday">Today</span>
   <span class="sep"></span>
   <button id="toggleMills" class="on" title="Show mills from the plate">Mills <span id="millCount"></span></button>
@@ -175,9 +180,9 @@
     },
     bounds: (() => { const xs = [], ys = []; plates.forEach(p => p.coordinates.forEach(([x, y]) => { xs.push(x); ys.push(y); }));
                      return [[Math.min(...xs), Math.min(...ys)], [Math.max(...xs), Math.max(...ys)]]; })(),
-    fitBoundsOptions: { padding: 24 },
+    fitBoundsOptions: { padding: window.innerWidth <= 640 ? { top: 110, bottom: 90, left: 20, right: 20 } : { top: 115, bottom: 90, left: 40, right: 40 } },
     attributionControl: false,
-    maxZoom: 16, minZoom: 7,
+    maxZoom: 16, minZoom: 5.5,
     pitchWithRotate: false, dragRotate: false, touchPitch: false
   });
   map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'bottom-right');
@@ -254,12 +259,11 @@
       const narrow = window.innerWidth <= 640;
       if (narrow) { map.resize(); map.jumpTo({ center: lngLat }); } else map.easeTo({ center: lngLat, offset: [-210, 0], duration: 500 });
     };
-    // district menu: zoom to a district's mills; #<district> in the address opens on it
-    const allBounds = map.getBounds();
+    // district menu: zoom to a district; #<district> in the address opens on it
+    const allBounds = plates.reduce((b, p) => { p.coordinates.forEach(c => b.extend(c)); return b; }, new maplibregl.LngLatBounds());
     const distBounds = id => {
       const p = plates.find(q => q.id === id);
-      const cs = features.features.filter(f => f.properties.district === p.title).map(f => f.geometry.coordinates);
-      const pts = cs.length > 1 ? cs : p.coordinates;
+      const pts = p.coordinates;  // the whole district, not just its mills (York has two)
       const xs = pts.map(c => c[0]), ys = pts.map(c => c[1]);
       return [[Math.min(...xs), Math.min(...ys)], [Math.max(...xs), Math.max(...ys)]];
     };
@@ -299,13 +303,13 @@
     const fade = document.getElementById('fade');
     const labP = document.getElementById('labPlate'), labT = document.getElementById('labToday');
     const apply = () => {
-      const v = fade.value / 100;
+      const v = 1 - fade.value / 100;  // left end = plate, right end = today
       plateIds.forEach(id => map.setPaintProperty(id, 'raster-opacity', v));
       labP.classList.toggle('lit', v >= 0.5); labT.classList.toggle('lit', v < 0.5);
     };
     fade.addEventListener('input', apply);
-    try { const v = localStorage.getItem('fade'); if (v !== null) { fade.value = v; apply(); } } catch (e) {}
-    fade.addEventListener('change', () => { try { localStorage.setItem('fade', fade.value); } catch (e) {} });
+    try { const v = localStorage.getItem('fadeToToday'); if (v !== null) { fade.value = v; apply(); } } catch (e) {}
+    fade.addEventListener('change', () => { try { localStorage.setItem('fadeToToday', fade.value); } catch (e) {} });
 
     document.getElementById('millCount').textContent = features.features.filter(f => f.properties.kind === 'mill').length;
     const tm = document.getElementById('toggleMills');

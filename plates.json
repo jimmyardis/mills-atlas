@@ -587,5 +587,36 @@
    ]
   ],
   "image": "plates/edgefield.webp"
+ },
+ {
+  "id": "newberry",
+  "title": "Newberry District",
+  "surveyor": "M. Coate",
+  "surveyed": "1819",
+  "atlas": "1825",
+  "order": 20,
+  "source": "David Rumsey Map Collection, list no. 2792.020 (IIIF RUMSEY~8~1~23873~860040), CC BY-NC-SA",
+  "gcps": 16,
+  "affine_rms_m": 622,
+  "note": "Cartouche: Surveyed by M. Coate, 1820. Improved for Mills' Atlas, 1825. Clipped on the Enoree from Odel's Ford to Avery's Ford, the Union line (dash-dot) to Greenshaw's Ford on the Tyger, the Tyger and the Broad (Fairfield side) to Ruff's Ferry, the Lexington line (N.17 E) to the Saluda, the Saluda (Edgefield side) up to Caldwell Island Ford, and on the Laurens side the outermost road, beyond which the plate draws nothing.",
+  "coordinates": [
+   [
+    -81.945158,
+    34.52278
+   ],
+   [
+    -81.350653,
+    34.52278
+   ],
+   [
+    -81.350653,
+    34.081632
+   ],
+   [
+    -81.945158,
+    34.081632
+   ]
+  ],
+  "image": "plates/newberry.webp"
  }
 ]

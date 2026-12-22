@@ -12,19 +12,19 @@
   "note": "Plate rotated about 17\u00b0 from north; survey distances drift regionally.",
   "coordinates": [
    [
-    -80.851754,
+    -80.871812,
     34.389656
    ],
    [
-    -79.710499,
+    -79.710506,
     34.389656
    ],
    [
-    -79.710499,
+    -79.710506,
     33.311172
    ],
    [
-    -80.851754,
+    -80.871812,
     33.311172
    ]
   ],
@@ -43,20 +43,20 @@
   "note": "Cartouche credits J. Boykin, 1820; Waddell's payment records credit Stephen H. Boykin for Kershaw. Clipped on the south to the Sumter and Richland lines. Perry corner and Pine Corner on the Richland line are shared control points with the Richland plate. Two mills drawn north of the Lancaster line below Hanging Rock (k07, k08) are counted on the Lancaster plate (n21, n22).",
   "coordinates": [
    [
-    -81.032445,
-    34.742817
+    -81.148525,
+    34.76855
    ],
    [
-    -80.157558,
-    34.742817
+    -80.157647,
+    34.76855
    ],
    [
-    -80.157558,
-    33.987187
+    -80.157647,
+    33.987147
    ],
    [
-    -81.032445,
-    33.987187
+    -81.148525,
+    33.987147
    ]
   ],
   "image": "plates/kershaw.webp"
@@ -131,25 +131,25 @@
   "atlas": "1825",
   "order": 5,
   "source": "David Rumsey Map Collection, list no. 2792.010 (IIIF RUMSEY~8~1~23863~860030), CC BY-NC-SA",
-  "gcps": 16,
-  "affine_rms_m": 809,
+  "gcps": 19,
+  "affine_rms_m": 988,
   "note": "Cartouche reads Surveyed by John Allen Tharp, 1820; the survey date here follows the manifest. Clipped on the far bank of the Broad, on the far bank of the Catawba and Wateree, and just past the Chester, Kershaw and Richland lines.",
   "coordinates": [
    [
-    -81.430335,
-    34.57296
+    -81.429581,
+    34.57608
    ],
    [
-    -80.760803,
-    34.57296
+    -80.760695,
+    34.57608
    ],
    [
-    -80.760803,
-    34.170437
+    -80.760695,
+    34.17045
    ],
    [
-    -81.430335,
-    34.170437
+    -81.429581,
+    34.17045
    ]
   ],
   "image": "plates/fairfield.webp"
@@ -548,11 +548,11 @@
    ],
    [
     -80.352182,
-    32.016356
+    31.966985
    ],
    [
     -81.433071,
-    32.016356
+    31.966985
    ]
   ],
   "image": "plates/beaufort.webp"
@@ -618,5 +618,253 @@
    ]
   ],
   "image": "plates/newberry.webp"
+ },
+ {
+  "id": "laurens",
+  "title": "Laurens District",
+  "surveyor": "Henry Gray",
+  "surveyed": "1818",
+  "atlas": "1825",
+  "order": 21,
+  "source": "David Rumsey Map Collection, list no. 2792.017 (IIIF RUMSEY~8~1~23870~860037), CC BY-NC-SA",
+  "gcps": 30,
+  "affine_rms_m": 944,
+  "note": "Cartouche: Surveyed by Henry Gray D.S., 1820. Improved for Mills' Atlas, 1825. Clipped on the Enoree from the Greenville corner to Odel's Ford; the road lettered Ninety Six Road, the dividing line with Newberry; the Saluda from Island Ford up to the Greenville corner; and the Greenville line (S.17 W 14 Miles 69 Ch.; S.4 E 3 Miles 45 Ch.; S.16 W 5 Miles 45 Ch.), which is still the county line.",
+  "coordinates": [
+   [
+    -82.323161,
+    34.789014
+   ],
+   [
+    -81.634225,
+    34.789014
+   ],
+   [
+    -81.634225,
+    34.204435
+   ],
+   [
+    -82.323161,
+    34.204435
+   ]
+  ],
+  "image": "plates/laurens.webp"
+ },
+ {
+  "id": "abbeville",
+  "title": "Abbeville District",
+  "surveyor": "William Robertson",
+  "surveyed": "1817",
+  "atlas": "1825",
+  "order": 22,
+  "source": "David Rumsey Map Collection, list no. 2792.002 (IIIF RUMSEY~8~1~23855~860022), CC BY-NC-SA",
+  "gcps": 31,
+  "affine_rms_m": 975,
+  "note": "Cartouche: Surveyed by Wm. Robertson, 1820. Improved for Mills' Atlas, 1825. The plate is engraved turned about 45 degrees. Clipped on the Pendleton line (N.45 E 29 Miles 75 Ch.) from the Black Gum on the Savannah to the Willow Oak marked A & P on the Saluda, still the Abbeville-Anderson county line; the Saluda (Laurens side); the Edgefield line (N.34 E 14 Miles 60 Ch., N.40 E 19 Miles 48 Ch.); and the Savannah (Georgia side).",
+  "coordinates": [
+   [
+    -82.744366,
+    34.486441
+   ],
+   [
+    -81.943644,
+    34.486441
+   ],
+   [
+    -81.943644,
+    33.835565
+   ],
+   [
+    -82.744366,
+    33.835565
+   ]
+  ],
+  "image": "plates/abbeville.webp"
+ },
+ {
+  "id": "union",
+  "title": "Union District",
+  "surveyor": "Richard Thompson",
+  "surveyed": "1818",
+  "atlas": "1825",
+  "order": 23,
+  "source": "David Rumsey Map Collection, list no. 2792.026 (IIIF RUMSEY~8~1~23879~860046), CC BY-NC-SA",
+  "gcps": 45,
+  "affine_rms_m": 1147,
+  "note": "Cartouche: Surveyed by R. Thompson, 1820. Improved for Mills' Atlas, 1825. Clipped on the Broad from the Spartanburgh line above Cherokee Ford to the mouth of the Tyger; the Tyger to Greenshaw's Ford; the Newberry line to Avery's Ford; the Enoree up to the Spartanburgh line; and the Spartanburgh line in five legs, of which the southern three are still the Union-Spartanburg county line.",
+  "coordinates": [
+   [
+    -81.857728,
+    35.075863
+   ],
+   [
+    -81.39894,
+    35.075863
+   ],
+   [
+    -81.39894,
+    34.439274
+   ],
+   [
+    -81.857728,
+    34.439274
+   ]
+  ],
+  "image": "plates/union.webp"
+ },
+ {
+  "id": "chester",
+  "title": "Chester District",
+  "surveyor": "Charles Boyd",
+  "surveyed": "1818",
+  "atlas": "1825",
+  "order": 24,
+  "source": "David Rumsey Map Collection, list no. 2792.005 (IIIF RUMSEY~8~1~23858~860025), CC BY-NC-SA",
+  "gcps": 27,
+  "affine_rms_m": 924,
+  "note": "Cartouche: Surveyed by Charles Boyd D.S. 1818. Improved for Mills' Atlas, 1825. Clipped on the York line (N.88 E 32 m.), the Catawba (Lancaster side), the Fairfield line (N.89 E nearly 30 Miles) and the Broad (Union side). Both straight lines are still the county lines.",
+  "coordinates": [
+   [
+    -81.498105,
+    34.823815
+   ],
+   [
+    -80.856061,
+    34.823815
+   ],
+   [
+    -80.856061,
+    34.541662
+   ],
+   [
+    -81.498105,
+    34.541662
+   ]
+  ],
+  "image": "plates/chester.webp"
+ },
+ {
+  "id": "york",
+  "title": "York District",
+  "surveyor": "Gordon Moore",
+  "surveyed": "1818",
+  "atlas": "1825",
+  "order": 25,
+  "source": "David Rumsey Map Collection, list no. 2792.028 (IIIF RUMSEY~8~1~23881~860048), CC BY-NC-SA",
+  "gcps": 38,
+  "affine_rms_m": 1103,
+  "note": "Cartouche: Surveyed by Gordon Moore, 1820. Improved for Mills' Atlas, 1825. Clipped on the North Carolina line (N.88 E 32 Miles 26 Chains), the Catawba down to Long Island, the state line of the Indian Land (N.50 E 15 1/4 m., 8 3/4 m.), Sugar Creek and the Catawba (Lancaster side), the Chester line (N.88 E 32 m.) and the Broad (Union and Spartanburgh side). Today's state line follows the same courses.",
+  "coordinates": [
+   [
+    -81.612954,
+    35.17538
+   ],
+   [
+    -80.858909,
+    35.17538
+   ],
+   [
+    -80.858909,
+    34.814642
+   ],
+   [
+    -81.612954,
+    34.814642
+   ]
+  ],
+  "image": "plates/york.webp"
+ },
+ {
+  "id": "spartanburgh",
+  "title": "Spartanburgh District",
+  "surveyor": "James Whitten",
+  "surveyed": "1818",
+  "atlas": "1825",
+  "order": 26,
+  "source": "David Rumsey Map Collection, list no. 2792.024 (IIIF RUMSEY~8~1~23877~860044), CC BY-NC-SA",
+  "gcps": 34,
+  "affine_rms_m": 743,
+  "note": "Cartouche: Surveyed by J. Whitten, 1820. Improved for Mills' Atlas, 1825. Clipped on the North Carolina line (N.88 E 32.40), the Broad (York side) to the lettered Corner of Union & York, the Union line in five legs, the Enoree (Laurens and Greenville side) and the Greenville line (S.2 E 22.64). The state line and the Greenville and Union lines are still county lines.",
+  "coordinates": [
+   [
+    -82.22854,
+    35.197471
+   ],
+   [
+    -81.565691,
+    35.197471
+   ],
+   [
+    -81.565691,
+    34.579488
+   ],
+   [
+    -82.22854,
+    34.579488
+   ]
+  ],
+  "image": "plates/spartanburgh.webp"
+ },
+ {
+  "id": "greenville",
+  "title": "Greenville District",
+  "surveyor": "George Salmon",
+  "surveyed": "1820",
+  "atlas": "1825",
+  "order": 27,
+  "source": "David Rumsey Map Collection, list no. 2792.011 (IIIF RUMSEY~8~1~23864~860031), CC BY-NC-SA",
+  "gcps": 45,
+  "affine_rms_m": 913,
+  "note": "Cartouche: Surveyed by George Salmon, 1820. Improved for Mills' Atlas, 1825. Clipped on the North Carolina line as run along the Blue Ridge by the 1815 commissioners, from Hickory Head Spring to the rock at the Spartanburgh corner; the Spartanburgh line (N.2 W 22.61); the Enoree; the Laurens line (N.17 E 14.69, N.4 W 3.45, N.46 E 5.45); and the Saluda and its South Fork (Pendleton side) back to Hickory Head.",
+  "coordinates": [
+   [
+    -82.765547,
+    35.216985
+   ],
+   [
+    -82.140858,
+    35.216985
+   ],
+   [
+    -82.140858,
+    34.48345
+   ],
+   [
+    -82.765547,
+    34.48345
+   ]
+  ],
+  "image": "plates/greenville.webp"
+ },
+ {
+  "id": "pendleton",
+  "title": "Pendleton District",
+  "surveyor": "Robert Stribling",
+  "surveyed": "1818",
+  "atlas": "1825",
+  "order": 28,
+  "source": "David Rumsey Map Collection, list no. 2792.022 (IIIF RUMSEY~8~1~23875~860042), CC BY-NC-SA",
+  "gcps": 70,
+  "affine_rms_m": 838,
+  "note": "Cartouche: Surveyed by Scribling, 1820. Improved for Mills' Atlas, 1825. The plate is engraved turned about 45 degrees. Clipped on the provisional boundary line with North Carolina (1813, agreed 1815) from the rock on the Chattooga to the stone above Sassafras Mountain; the South Fork of the Saluda and the Saluda (Greenville side); the Abbeville line (N.45 E 29 Miles 75 Chains); and the Savannah, Tugaloo and Chattooga (Georgia side).",
+  "coordinates": [
+   [
+    -83.353107,
+    35.087587
+   ],
+   [
+    -82.31178,
+    35.087587
+   ],
+   [
+    -82.31178,
+    34.20958
+   ],
+   [
+    -83.353107,
+    34.20958
+   ]
+  ],
+  "image": "plates/pendleton.webp"
  }
 ]
